@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geodetect"
+version = "0.1.0"
+description = "Aerial object detection and geo-referencing pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "ultralytics",
+    "rasterio",
+    "geopandas",
+    "folium",
+    "streamlit",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
