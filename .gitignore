@@ -28,3 +28,6 @@ runs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Kept on this computer only
+terminology.txt

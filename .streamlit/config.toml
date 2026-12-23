@@ -1,0 +1,6 @@
+[server]
+# Only reachable from this computer. The default listens on the whole network.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
