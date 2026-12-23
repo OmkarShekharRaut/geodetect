@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "zones",
+"features": [
+{ "type": "Feature", "properties": { "zone": "car_park" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -105.0794728, 39.8140709 ], [ -105.079469, 39.8147013 ], [ -105.0802865, 39.8147043 ], [ -105.0802903, 39.8140738 ], [ -105.0794728, 39.8140709 ] ] ] } },
+{ "type": "Feature", "properties": { "zone": "residential_north" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -105.0750441, 39.8183392 ], [ -105.0750375, 39.81942 ], [ -105.0764391, 39.819425 ], [ -105.0764456, 39.8183443 ], [ -105.0750441, 39.8183392 ] ] ] } },
+{ "type": "Feature", "properties": { "zone": "residential_south" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -105.0757165, 39.8145371 ], [ -105.07571, 39.8156178 ], [ -105.0771115, 39.8156229 ], [ -105.077118, 39.8145421 ], [ -105.0757165, 39.8145371 ] ] ] } },
+{ "type": "Feature", "properties": { "zone": "main_road" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -105.0718469, 39.8178705 ], [ -105.0718403, 39.8189512 ], [ -105.0732418, 39.8189563 ], [ -105.0732484, 39.8178756 ], [ -105.0718469, 39.8178705 ] ] ] } }
+]
+}
